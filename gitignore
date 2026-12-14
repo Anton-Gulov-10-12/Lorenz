@@ -1,0 +1,5 @@
+lorenz
+*.csv
+plot_lorenz.gp
+lorenz_trajectories.png
+.DS_Store
